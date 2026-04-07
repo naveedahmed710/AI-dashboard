@@ -1,0 +1,20 @@
+# Python / backend
+backend/__pycache__/
+backend/**/*.py[cod]
+backend/dashboard.db*
+backend/.venv/
+venv/
+.env
+.env.*
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/

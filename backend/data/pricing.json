@@ -1,0 +1,222 @@
+[
+  {
+    "provider": "OpenAI",
+    "model": "GPT-4o",
+    "context_window": "128K",
+    "input_per_million": 2.50,
+    "output_per_million": 10.00,
+    "modalities": "Text, Image, Audio",
+    "api_available": true,
+    "notes": "Flagship multimodal model"
+  },
+  {
+    "provider": "OpenAI",
+    "model": "GPT-4o mini",
+    "context_window": "128K",
+    "input_per_million": 0.15,
+    "output_per_million": 0.60,
+    "modalities": "Text, Image",
+    "api_available": true,
+    "notes": "Cost-efficient"
+  },
+  {
+    "provider": "OpenAI",
+    "model": "o1",
+    "context_window": "200K",
+    "input_per_million": 15.00,
+    "output_per_million": 60.00,
+    "modalities": "Text, Image",
+    "api_available": true,
+    "notes": "Extended reasoning"
+  },
+  {
+    "provider": "OpenAI",
+    "model": "o3-mini",
+    "context_window": "200K",
+    "input_per_million": 1.10,
+    "output_per_million": 4.40,
+    "modalities": "Text",
+    "api_available": true,
+    "notes": "Efficient reasoning"
+  },
+  {
+    "provider": "Anthropic",
+    "model": "Claude 3.5 Sonnet",
+    "context_window": "200K",
+    "input_per_million": 3.00,
+    "output_per_million": 15.00,
+    "modalities": "Text, Image",
+    "api_available": true,
+    "notes": "Top coding & analysis"
+  },
+  {
+    "provider": "Anthropic",
+    "model": "Claude 3.5 Haiku",
+    "context_window": "200K",
+    "input_per_million": 0.80,
+    "output_per_million": 4.00,
+    "modalities": "Text, Image",
+    "api_available": true,
+    "notes": "Fast & affordable"
+  },
+  {
+    "provider": "Anthropic",
+    "model": "Claude 3 Opus",
+    "context_window": "200K",
+    "input_per_million": 15.00,
+    "output_per_million": 75.00,
+    "modalities": "Text, Image",
+    "api_available": true,
+    "notes": "Most powerful Claude"
+  },
+  {
+    "provider": "Google",
+    "model": "Gemini 1.5 Pro",
+    "context_window": "2M",
+    "input_per_million": 1.25,
+    "output_per_million": 5.00,
+    "modalities": "Text, Image, Video, Audio",
+    "api_available": true,
+    "notes": "Longest context window"
+  },
+  {
+    "provider": "Google",
+    "model": "Gemini 1.5 Flash",
+    "context_window": "1M",
+    "input_per_million": 0.075,
+    "output_per_million": 0.30,
+    "modalities": "Text, Image, Video, Audio",
+    "api_available": true,
+    "notes": "Fastest Gemini"
+  },
+  {
+    "provider": "Google",
+    "model": "Gemini 2.0 Flash",
+    "context_window": "1M",
+    "input_per_million": 0.10,
+    "output_per_million": 0.40,
+    "modalities": "Text, Image, Audio",
+    "api_available": true,
+    "notes": "Latest generation"
+  },
+  {
+    "provider": "Meta",
+    "model": "Llama 3.1 405B",
+    "context_window": "128K",
+    "input_per_million": null,
+    "output_per_million": null,
+    "modalities": "Text",
+    "api_available": false,
+    "notes": "Open weights, self-host"
+  },
+  {
+    "provider": "Meta",
+    "model": "Llama 3.1 70B",
+    "context_window": "128K",
+    "input_per_million": null,
+    "output_per_million": null,
+    "modalities": "Text",
+    "api_available": false,
+    "notes": "Open weights, self-host"
+  },
+  {
+    "provider": "Mistral AI",
+    "model": "Mistral Large 2",
+    "context_window": "128K",
+    "input_per_million": 2.00,
+    "output_per_million": 6.00,
+    "modalities": "Text",
+    "api_available": true,
+    "notes": "Top European model"
+  },
+  {
+    "provider": "Mistral AI",
+    "model": "Mistral Small",
+    "context_window": "32K",
+    "input_per_million": 0.10,
+    "output_per_million": 0.30,
+    "modalities": "Text",
+    "api_available": true,
+    "notes": "Efficient & affordable"
+  },
+  {
+    "provider": "Mistral AI",
+    "model": "Codestral",
+    "context_window": "32K",
+    "input_per_million": 0.10,
+    "output_per_million": 0.30,
+    "modalities": "Text (Code)",
+    "api_available": true,
+    "notes": "Code specialist"
+  },
+  {
+    "provider": "Cohere",
+    "model": "Command R+",
+    "context_window": "128K",
+    "input_per_million": 2.50,
+    "output_per_million": 10.00,
+    "modalities": "Text",
+    "api_available": true,
+    "notes": "RAG optimized"
+  },
+  {
+    "provider": "Cohere",
+    "model": "Command R",
+    "context_window": "128K",
+    "input_per_million": 0.15,
+    "output_per_million": 0.60,
+    "modalities": "Text",
+    "api_available": true,
+    "notes": "Affordable RAG"
+  },
+  {
+    "provider": "DeepSeek",
+    "model": "DeepSeek-V3",
+    "context_window": "128K",
+    "input_per_million": 0.014,
+    "output_per_million": 0.28,
+    "modalities": "Text",
+    "api_available": true,
+    "notes": "Extremely cost-efficient"
+  },
+  {
+    "provider": "DeepSeek",
+    "model": "DeepSeek-R1",
+    "context_window": "128K",
+    "input_per_million": 0.14,
+    "output_per_million": 2.19,
+    "modalities": "Text",
+    "api_available": true,
+    "notes": "Reasoning model"
+  },
+  {
+    "provider": "xAI",
+    "model": "Grok-2",
+    "context_window": "131K",
+    "input_per_million": 2.00,
+    "output_per_million": 10.00,
+    "modalities": "Text, Image",
+    "api_available": true,
+    "notes": "Real-time web access"
+  },
+  {
+    "provider": "Alibaba",
+    "model": "Qwen2.5 72B",
+    "context_window": "128K",
+    "input_per_million": null,
+    "output_per_million": null,
+    "modalities": "Text",
+    "api_available": false,
+    "notes": "Open weights"
+  },
+  {
+    "provider": "Microsoft",
+    "model": "Phi-3 Medium",
+    "context_window": "128K",
+    "input_per_million": null,
+    "output_per_million": null,
+    "modalities": "Text",
+    "api_available": false,
+    "notes": "Small but capable"
+  }
+]
