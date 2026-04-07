@@ -30,6 +30,15 @@ Features sortable tables, sparkline mini-charts, and expandable 30-day line char
 ### Visitor Tracking
 Records page visits and displays the monthly visitor count in the footer. Data is persisted in the database.
 
+## Ports (local development)
+
+| Service | Port | URL |
+|--------|------|-----|
+| Frontend (Vite) | **4006** | http://localhost:4006 |
+| Backend (FastAPI API) | **4007** | http://localhost:4007 |
+
+The Vite dev server proxies `/api/*` to the backend on 4007.
+
 ## Getting Started
 
 ### Prerequisites
